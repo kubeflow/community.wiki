@@ -4,8 +4,9 @@ Location: Google Building MP1, 1155 Borregas Ave, Sunnyvale, CA 94089
 
 # Day 1, October 28: Kubeflow Summit
 
-[SUBMIT TO THE CFP](https://docs.google.com/forms/d/e/1FAIpQLSffqnitUTNeoysZemsJ4x73Ll-juYLJfjTRwavDc5UzegybBw/viewform)
-REGISTER HERE 
+[**SUBMIT TO THE CFP**](https://docs.google.com/forms/d/e/1FAIpQLSffqnitUTNeoysZemsJ4x73Ll-juYLJfjTRwavDc5UzegybBw/viewform)
+
+**REGISTER HERE** 
 
 Join us at Kubeflow Summit to learn best practices for managing end-to-end machine learning workflows from training all the way to deployment.
 
