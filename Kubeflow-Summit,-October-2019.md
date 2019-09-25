@@ -47,7 +47,7 @@ We have arranged a room block at the [Hilton Santa Clara](https://www3.hilton.co
 ## Will there be event parking? 
 The Google offices offer parking, but carpooling or rideshares are encouraged if possible. If you are staying at the Hilton Santa Clara, we are arranging a shuttle from the hotel to MP1.  
 ## This event overlaps with Tensorflow World. Was that intentional?
-Yes! To enable users and contributors traveling internationally or cross-country to attend both events, we scheduled Kubeflow Summit to coincide with Tensorflow World. For those interested in advanced Kubeflow topics as well as TFX and Tensorflow, Kubeflow Summit will be a great complement to the TF World program. 
+Yes! To enable users and contributors traveling internationally or cross-country to attend both events, we scheduled Kubeflow Summit to coincide with Tensorflow World. For those interested in advanced Kubeflow topics as well as TFX and Tensorflow, Kubeflow Summit will be a great complement to the TF World program. **To that end, all Kubeflow Summit registrants will receive 20% off their Tensorflow World passes. **
 
 # Code of Conduct
 All speakers, attendees, and event staff are expected to abide by the [Kubeflow Project Code of Conduct](https://github.com/kubeflow/community/blob/master/CODE_OF_CONDUCT.md) at Kubeflow Summit and any related events.
