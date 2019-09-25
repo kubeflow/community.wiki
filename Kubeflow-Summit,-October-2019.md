@@ -12,7 +12,7 @@ Topics we expect to cover: Kubeflow in on-prem and hybrid environments; ML pipel
 
 [**SUBMIT TO THE CFP**](https://docs.google.com/forms/d/e/1FAIpQLSffqnitUTNeoysZemsJ4x73Ll-juYLJfjTRwavDc5UzegybBw/viewform)
 
-**REGISTER HERE** 
+[**REGISTER HERE**](https://www.eventbrite.com/e/kubeflow-summit-2019-tickets-73483084885) 
 
 ## Sample Agenda
 * 8:00 am - 9:00 am  Breakfast and Registration
