@@ -3,5 +3,5 @@ The Kubeflow Project runs several events for our contributors and user communiti
 # 2019
 
 * Kubeflow Summit, October 28-29, Sunnyvale, CA
-* Kubeflow Doc Sprint, July 11-12, Kirkland, WA and Online 
-* Kubeflow Contributor Summit, March 12-13, Sunnyvale, CA ([Agenda](https://docs.google.com/document/d/14Jr79aWVjsJg8xq38CLVE4rKRwM1_-gHLuxhGAhrGTI/edit))
+* [Kubeflow Doc Sprint](https://github.com/kubeflow/website/wiki/Kubeflow-Doc-Sprint), July 11-12, Kirkland, WA and Online 
+* [Kubeflow Contributor Summit](https://docs.google.com/document/d/14Jr79aWVjsJg8xq38CLVE4rKRwM1_-gHLuxhGAhrGTI/edit) Kubeflow Contributor Summit, March 12-13, Sunnyvale, CA
