@@ -1,6 +1,6 @@
 Kubeflow Summit is dedicated to bringing together the users and builders of the leading OSS project for machine learning on Kubernetes. This time we've broken the program into two separate days: Day 1 will focus on the user, with presentations from Kubeflow experts and hands-on workshops. Day 2 is dedicated to our Kubeflow Contributor Summit, a chance for project maintainers and contributors to collaborate in person. Find details for both events below.  
 
-Location: Google Building MP1, 1155 Borregas Ave, Sunnyvale, CA 94089
+Location: [Google Building MP1, 1155 Borregas Ave, Sunnyvale, CA 94089](https://goo.gl/maps/6hirK5EKcACNQGvD9)
 
 # Day 1, October 28: Kubeflow Summit
 
@@ -26,7 +26,7 @@ Topics we expect to cover: Kubeflow in on-prem and hybrid environments; ML pipel
 
 # Day 2, October 29: Kubeflow Contributor Summit
 
-Join us at the Kubeflow Contributor Summit, where we will hear from project leaders, discuss important community topics, and meet with Working Groups and Special Interest Groups to collaborate in person. This event is Day 2 of the Kubeflow Summit October 2019.
+Join us at the Kubeflow Contributor Summit, where we will hear from project leaders, discuss important community topics, and meet with Working Groups and Special Interest Groups to collaborate in person. This event is Day 2 of the Kubeflow Summit October 2019. All Kubeflow contributors or those interested in contributing are encouraged to attend.
 
 [REGISTER HERE](https://docs.google.com/forms/d/e/1FAIpQLScSJvJ2dX8y4zuV326UKkOYhzKtbznavO5AN6J6nbrUMZVdAw/viewform)
 
@@ -40,4 +40,18 @@ Join us at the Kubeflow Contributor Summit, where we will hear from project lead
 * 3:30 pm - 5:00 pm Special Topic Discussions
 * 5:00 pm - 5:30 pm Closing
 
+# Event FAQ
+
+## Are there recommended hotels to stay in the area?
+We have arranged a room block at the Hilton Santa Clara for a limited number of people. [Book your room here.](http://www.hilton.com/en/hi/groups/personalized/S/SJCSCHF-GOOGLE-20191027/index.jhtml)  
+## Will there be event parking? 
+The Google offices offer parking, but carpooling or rideshares are encouraged if possible. If you are staying at the Hilton Santa Clara, we are arranging a shuttle from the hotel to MP1.  
+## This event overlaps with Tensorflow World. Was that intentional?
+Yes! To enable users and contributors traveling internationally or cross-country to attend both events, we scheduled Kubeflow Summit to coincide with Tensorflow World. For those interested in advanced Kubeflow topics as well as TFX and Tensorflow, Kubeflow Summit will be a great complement to the TF World program. 
+
+# Code of Conduct
+All speakers, attendees, and event staff are expected to abide by the [Kubeflow Project Code of Conduct](https://github.com/kubeflow/community/blob/master/CODE_OF_CONDUCT.md) at Kubeflow Summit and any related events.
+
+# Get In Touch
+Please reach out to event organizers at [events@kubeflow.org](mailto:events@kubeflow.org) with any questions you may have. 
 
