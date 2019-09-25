@@ -43,7 +43,7 @@ Join us at the Kubeflow Contributor Summit, where we will hear from project lead
 # Event FAQ
 
 ## Are there recommended hotels to stay in the area?
-We have arranged a room block at the Hilton Santa Clara for a limited number of people. [Book your room here.](http://www.hilton.com/en/hi/groups/personalized/S/SJCSCHF-GOOGLE-20191027/index.jhtml)  
+We have arranged a room block at the [Hilton Santa Clara](https://www3.hilton.com/en/hotels/california/hilton-santa-clara-SJCSCHF/index.html) for a limited number of people. [Book your room here.](http://www.hilton.com/en/hi/groups/personalized/S/SJCSCHF-GOOGLE-20191027/index.jhtml)  
 ## Will there be event parking? 
 The Google offices offer parking, but carpooling or rideshares are encouraged if possible. If you are staying at the Hilton Santa Clara, we are arranging a shuttle from the hotel to MP1.  
 ## This event overlaps with Tensorflow World. Was that intentional?
