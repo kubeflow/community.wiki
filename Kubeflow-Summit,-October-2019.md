@@ -10,19 +10,20 @@ We'll look at data science use cases for Kubeflow, the devops challenges those p
 
 Topics we expect to cover: Kubeflow in on-prem and hybrid environments; ML pipelines and metadata management; model training, validation and serving, automating and scaling ML deployments; hands-on Kubeflow training; reference architectures; hyperparameter tuning; Kubeflow in the enterprise.
 
-[**SUBMIT TO THE CFP**](https://docs.google.com/forms/d/e/1FAIpQLSffqnitUTNeoysZemsJ4x73Ll-juYLJfjTRwavDc5UzegybBw/viewform)
-
 [**REGISTER HERE**](https://www.eventbrite.com/e/kubeflow-summit-2019-tickets-73483084885) 
 
-## Sample Agenda
+[**FULL AGENDA**]
+
+## Day Structure
 * 8:00 am - 9:00 am  Breakfast and Registration
-* 9:00 am - 9:30 am  Keynote 
+* 9:00 am - 9:30 am  Keynotes 
 * 9:30 am - 12:30 pm  Sessions & morning break
 * 12:30 pm - 1:30 pm  Lunch
-* 1:30 pm - 4:00 pm  Workshop
-* 1:30 pm - 4:00 pm  Sessions & afternoon break
-* 4:00 pm - 5:00 pm  Closing Keynotes
+* 1:30 pm - 3:10 pm  Sessions & afternoon break
+* 3:10 pm - 5:00 pm  Closing Keynotes
+* 1:30 pm - 5:00 pm  Breakout Workshop
 * 5:00 pm - 7:00 pm  Summit Reception
+
 
 # Day 2, October 29: Kubeflow Contributor Summit
 
