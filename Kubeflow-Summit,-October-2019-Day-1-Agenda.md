@@ -79,12 +79,6 @@
 </tr>
 <tr>
 <td></td>
-<td>Large-scale V/* correspondence learning on high-content neural sensing data (where labels are scarce)<br>
-</td>
-<td>Christopher Beitel (UCSF)</td>
-</tr>
-<tr>
-<td></td>
 <td>TBA<br>
 </td>
 <td>Barton Rhodes (DaVita) & Maulin Patel (Google)</td>
