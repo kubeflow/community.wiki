@@ -12,7 +12,7 @@ Topics we expect to cover: Kubeflow in on-prem and hybrid environments; ML pipel
 
 [**REGISTER HERE**](https://www.eventbrite.com/e/kubeflow-summit-2019-tickets-73483084885) 
 
-[**FULL AGENDA**]
+[**FULL AGENDA**](https://github.com/kubeflow/community/wiki/Kubeflow-Summit,-October-2019-Day-1-Agenda)
 
 ## Day Structure
 * 8:00 am - 9:00 am  Breakfast and Registration
