@@ -1,5 +1,5 @@
 
-# Kubeflow Summit - Monday, October 28
+# Kubeflow Summit Agenda - Monday, October 28
 ## Main Track, MP1 Accelerometer
 
 <table>
