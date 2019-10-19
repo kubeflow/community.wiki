@@ -161,7 +161,7 @@
 <tr>
 <td>4.00pm</td>
 <td>From Training to Explainability via GitOps</td>
-<td>Ryan James (Seldon)</td>
+<td>Ryan Dawson (Seldon)</td>
 </tr>
 <tr>
 <td>4.20pm</td>
