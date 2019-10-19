@@ -79,7 +79,7 @@
 </tr>
 <tr>
 <td></td>
-<td>TBA<br>
+<td>Deploying and running Kubeflow on Anthos: KFP and long-running jobs with on-prem GPUs
 </td>
 <td>Barton Rhodes (DaVita) & Maulin Patel (Google)</td>
 </tr>
@@ -88,7 +88,7 @@
 <td></td>
 <td>Fintech: Porting a Custom ML Model to Kubeflow<br>
 </td>
-<td>Laura  Schornack (JP Morgan) & Josh Bottum (Arrikto)</td>
+<td>Laura Schornack (JP Morgan) & Josh Bottum (Arrikto)</td>
 </tr>
 <tr>
 <td><strong>12.30pm</strong></td>
