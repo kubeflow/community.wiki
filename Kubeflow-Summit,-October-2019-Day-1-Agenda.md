@@ -67,6 +67,11 @@
 </tr>
 <tr>
 <td></td>
+<td>Simplifying the Creation of Machine Learning Workflow Pipelines for IoT Applications with Kubeflow</td>
+<td>Timo Mechler (SmartDeployAI)</td>
+</tr>
+<tr>
+<td></td>
 <td>Large-scale V/* correspondence learning on high-content neural sensing data (where labels are scarce)<br>
 </td>
 <td>Christopher Beitel (UCSF)</td>
