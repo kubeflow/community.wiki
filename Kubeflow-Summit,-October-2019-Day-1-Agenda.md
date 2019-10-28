@@ -101,7 +101,7 @@
 </tr>
 <tr>
 <td>1.50pm</td>
-<td><strong>Usage Lightning Talks</strong><br>
+<td><strong>Technical Lightning Talks</strong><br>
 </td>
 <td>10 minutes each</td>
 </tr>
