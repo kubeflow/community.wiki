@@ -1,4 +1,5 @@
-# Kubeflow Contributor Summit - Tuesday, October 29
+# Kubeflow Contributor Summit
+## Tuesday, October 29
 ## Agenda
 
 <table>
