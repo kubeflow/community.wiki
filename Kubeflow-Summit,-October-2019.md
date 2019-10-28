@@ -10,7 +10,7 @@ We'll look at data science use cases for Kubeflow, the devops challenges those p
 
 Topics we expect to cover: Kubeflow in on-prem and hybrid environments; ML pipelines and metadata management; model training, validation and serving, automating and scaling ML deployments; hands-on Kubeflow training; reference architectures; hyperparameter tuning; Kubeflow in the enterprise.
 
-[**REGISTER HERE**](https://www.eventbrite.com/e/kubeflow-summit-2019-tickets-73483084885) 
+[**REGISTRATION CLOSED**]
 
 [**FULL AGENDA**](https://github.com/kubeflow/community/wiki/Kubeflow-Summit,-October-2019-Day-1-Agenda)
 
@@ -29,8 +29,9 @@ Topics we expect to cover: Kubeflow in on-prem and hybrid environments; ML pipel
 
 Join us at the Kubeflow Contributor Summit, where we will hear from project leaders, discuss important community topics, and meet with Working Groups and Special Interest Groups to collaborate in person. This event is Day 2 of the Kubeflow Summit October 2019. All Kubeflow contributors or those interested in contributing are encouraged to attend.
 
-[REGISTER HERE](https://docs.google.com/forms/d/e/1FAIpQLScSJvJ2dX8y4zuV326UKkOYhzKtbznavO5AN6J6nbrUMZVdAw/viewform)
-[FULL AGENDA]
+[**REGISTER HERE**](https://docs.google.com/forms/d/e/1FAIpQLScSJvJ2dX8y4zuV326UKkOYhzKtbznavO5AN6J6nbrUMZVdAw/viewform)
+
+[**FULL AGENDA**]
 (https://github.com/kubeflow/community/wiki/Kubeflow-Summit,-October-29-Day-2-Agenda)
 
 ## Sample Agenda
