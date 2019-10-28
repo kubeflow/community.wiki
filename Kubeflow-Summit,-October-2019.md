@@ -31,8 +31,7 @@ Join us at the Kubeflow Contributor Summit, where we will hear from project lead
 
 [**REGISTER HERE**](https://docs.google.com/forms/d/e/1FAIpQLScSJvJ2dX8y4zuV326UKkOYhzKtbznavO5AN6J6nbrUMZVdAw/viewform)
 
-[**FULL AGENDA**]
-(https://github.com/kubeflow/community/wiki/Kubeflow-Summit,-October-29-Day-2-Agenda)
+[**FULL AGENDA**](https://github.com/kubeflow/community/wiki/Kubeflow-Summit,-October-29-Day-2-Agenda)
 
 ## Sample Agenda
 * 8:30 am - 9:30 am Breakfast
