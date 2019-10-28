@@ -107,9 +107,9 @@ Kubeflow components for 1.0 and production-readiness.</td>
 <tr>
 <td></td>
 <td>Security & Auth</td>
-<td>How can we provide better documentation and functionality<br>
- for using Kubeflow in environments with high regulatory & <br>
-compliance requirements?</td>
+<td>How can we provide better documentation<br>
+and functionality for using Kubeflow in <br>
+environments with high regulatory & <br>compliance requirements?</td>
 </tr>
 <tr>
 <td></td>
