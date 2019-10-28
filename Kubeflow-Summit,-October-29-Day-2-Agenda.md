@@ -115,9 +115,9 @@ environments with high regulatory & <br>compliance requirements?</td>
 <td></td>
 <td>Data Science UX<br>
 </td>
-<td>What can we do to improve the data science experience on<br>
-Kubeflow, natively or through better integrations with data <br>
-science tools?</td>
+<td>What can we do to improve the data science experience on
+Kubeflow, natively or
+through better integrations with data science tools?</td>
 </tr>
 <tr>
 <td></td>
