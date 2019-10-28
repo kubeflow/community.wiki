@@ -72,7 +72,7 @@
 </tr>
 <tr>
 <td></td>
-<td>Large-scale V/* correspondence learning on high-content neural sensing data (where labels are scarce)<br>
+<td>End-to-end Example: Consumer loan acceptance scoring using Kubeflow<br>
 </td>
 <td>Radovan Parrak (Credo)</td>
 </tr>
