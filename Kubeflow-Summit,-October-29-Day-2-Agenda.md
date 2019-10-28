@@ -132,7 +132,7 @@
 <tr>
 <td><strong>5.20pm</strong></td>
 <td><strong>Closing Comments</strong></td>
-<td>Thea Lamkin & Jermey Lewi (Google)</td>
+<td>Thea Lamkin & Jeremy Lewi (Google)</td>
 </tr>
 </tbody>
 </table>
