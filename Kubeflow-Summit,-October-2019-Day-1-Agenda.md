@@ -74,12 +74,6 @@
 <td></td>
 <td>Large-scale V/* correspondence learning on high-content neural sensing data (where labels are scarce)<br>
 </td>
-<td>Christopher Beitel (UCSF)</td>
-</tr>
-<tr>
-<td></td>
-<td>End-to-end example: Consumer loan acceptance scoring using Kubeflow<br>
-</td>
 <td>Radovan Parrak (Credo)</td>
 </tr>
 <tr>
@@ -140,12 +134,6 @@
 <td>Automated Experiment and Artifact Tracking for Kubeflow<br>
 </td>
 <td>Yaron Ekshtein (Iguazio)</td>
-</tr>
-<tr>
-<td></td>
-<td>From JupyterLab Notebooks to Kubeflow Pipelines in one click<br>
-</td>
-<td>Luciano Resende & Alan Chin (IBM)</td>
 </tr>
 <tr>
 <td>2.50pm</td>
