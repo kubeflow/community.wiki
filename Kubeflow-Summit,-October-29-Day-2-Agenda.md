@@ -1,5 +1,11 @@
 # Kubeflow Contributor Summit
 ## Tuesday, October 29
+## Details
+Join us for Day 2 of the Kubeflow Summit, focused on Kubeflow's Contributor community. We'll have the opportunity to hear about the latest project updates (contributor experience, 1.0 workstreams, etc) from project maintainers and meet with Kubeflow's SIGs and Working Groups to plan for 2020. We'll end the day with special topics discussions around 1.0 preparation, security, and data science experience. 
+
+We'll be in the same venue as Day 1:
+[Google Building MP1, 1155 Borregas Ave, Sunnyvale, CA 94089](https://goo.gl/maps/6hirK5EKcACNQGvD9)
+
 ## Agenda
 
 <table>
