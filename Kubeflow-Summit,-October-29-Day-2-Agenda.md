@@ -28,7 +28,8 @@
 <tr>
 <td></td>
 <td>User Survey Results & Issue Triage</td>
-<td>Josh Bottum (Arrikto) & Elvira Dzhuraeva (Cisco)</td>
+<td>Josh Bottum (Arrikto)<br>
+& Elvira Dzhuraeva (Cisco)</td>
 </tr>
 <tr>
 <td></td>
@@ -100,29 +101,36 @@
 <td></td>
 <td>Kubeflow 1.0 & Enterprise Readiness<br>
 </td>
-<td>Discussion and planning around preparing Kubeflow components for 1.0 and production-readiness.</td>
+<td>Discussion and planning around preparing Kubeflow<br>
+ components for 1.0 and production-readiness.</td>
 </tr>
 <tr>
 <td></td>
 <td>Security & Auth</td>
-<td>How can we provide better documentation and functionality for using Kubeflow in environments with high regulatory & compliance requirements?</td>
+<td>How can we provide better documentation and functionality<br>
+ for using Kubeflow in environments with high regulatory & <br>
+compliance requirements?</td>
 </tr>
 <tr>
 <td></td>
 <td>Data Science UX<br>
 </td>
-<td>What can we do to improve the data science experience on Kubeflow, natively or through better integrations with data science tools?</td>
+<td>What can we do to improve the data science experience on<br>
+Kubeflow, natively or through better integrations with data <br>
+science tools?</td>
 </tr>
 <tr>
 <td></td>
 <td>Cloud Integrations<br>
 </td>
-<td>What documentation and integrations are needed to make sure Kubeflow runs well in every cloud?</td>
+<td>What documentation and integrations are needed to make <br>
+sure Kubeflow runs well in every cloud?</td>
 </tr>
 <tr>
 <td></td>
 <td>Diversity</td>
-<td>How do we encourage more diversity in our contributor and user communities?</td>
+<td>How do we encourage more diversity in our contributor and<br>
+ user communities?</td>
 </tr>
 <tr>
 <td><strong>5.00pm</strong></td>
