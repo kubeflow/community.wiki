@@ -30,6 +30,8 @@ Topics we expect to cover: Kubeflow in on-prem and hybrid environments; ML pipel
 Join us at the Kubeflow Contributor Summit, where we will hear from project leaders, discuss important community topics, and meet with Working Groups and Special Interest Groups to collaborate in person. This event is Day 2 of the Kubeflow Summit October 2019. All Kubeflow contributors or those interested in contributing are encouraged to attend.
 
 [REGISTER HERE](https://docs.google.com/forms/d/e/1FAIpQLScSJvJ2dX8y4zuV326UKkOYhzKtbznavO5AN6J6nbrUMZVdAw/viewform)
+[FULL AGENDA]
+(https://github.com/kubeflow/community/wiki/Kubeflow-Summit,-October-29-Day-2-Agenda)
 
 ## Sample Agenda
 * 8:30 am - 9:30 am Breakfast
@@ -37,7 +39,7 @@ Join us at the Kubeflow Contributor Summit, where we will hear from project lead
 * 10:30 am - 12:30 pm WG/SIG Working Sessions
 * 12:30 pm - 1:30 pm Lunch
 * 1:30 pm - 3:00 pm WG/SIG Working Sessions
-* 3:00 pm - 3:30 pm WG/SIG Presentations
+* 3:00 pm - 3:30 pm Break
 * 3:30 pm - 5:00 pm Special Topic Discussions
 * 5:00 pm - 5:30 pm Closing
 
