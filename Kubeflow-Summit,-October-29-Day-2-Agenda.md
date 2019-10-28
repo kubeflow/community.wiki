@@ -129,8 +129,8 @@ sure Kubeflow runs well in every cloud?</td>
 <tr>
 <td></td>
 <td>Diversity</td>
-<td>How do we encourage more diversity in our contributor and<br>
- user communities?</td>
+<td>How do we encourage more diversity in our contributor <br>
+and user communities?</td>
 </tr>
 <tr>
 <td><strong>5.00pm</strong></td>
