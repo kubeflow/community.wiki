@@ -57,7 +57,7 @@
 <td></td>
 <td>Supporting Distributed Tensorflow with Kubeflow Operators<br>
 </td>
-<td>Kevin Black (Bloomerg)</td>
+<td>Kevin Black & CJ Zheng (Bloomerg)</td>
 </tr>
 <tr>
 <td></td>
