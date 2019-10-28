@@ -90,6 +90,26 @@ We'll be in the same venue as Day 1:
 <td>Discussions held concurrently.</td>
 </tr>
 <tr>
+<td></td>
+<td>Pipelines</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Katib</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Contributor Experience</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Documentation & Outreach</td>
+<td></td>
+</tr>
+<tr>
 <td><strong>2.45pm</strong></td>
 <td><strong>Group Presentations</strong><br>
 </td>
