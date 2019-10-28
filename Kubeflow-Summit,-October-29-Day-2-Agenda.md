@@ -101,8 +101,9 @@
 <td></td>
 <td>Kubeflow 1.0 & Enterprise Readiness<br>
 </td>
-<td>Discussion and planning around preparing Kubeflow<br>
- components for 1.0 and production-readiness.</td>
+<td>Discussion and planning around preparing <br>
+Kubeflow components for 1.0 and production-<br>
+readiness.</td>
 </tr>
 <tr>
 <td></td>
