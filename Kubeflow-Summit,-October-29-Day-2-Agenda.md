@@ -56,7 +56,7 @@ We'll be in the same venue as Day 1:
 </tr>
 <tr>
 <td></td>
-<td>KF Serving</td>
+<td>Katib</td>
 <td></td>
 </tr>
 <tr>
@@ -96,7 +96,7 @@ We'll be in the same venue as Day 1:
 </tr>
 <tr>
 <td></td>
-<td>Katib</td>
+<td>KFServing</td>
 <td></td>
 </tr>
 <tr>
